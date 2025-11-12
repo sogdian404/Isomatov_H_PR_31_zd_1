@@ -1,0 +1,16 @@
+C:\Users\305-8\Desktop\ixs\Isomatov_h_PR_31_zd_5\bin\Debug\net5.0\Isomatov_h_PR_31_zd_5.exe
+C:\Users\305-8\Desktop\ixs\Isomatov_h_PR_31_zd_5\bin\Debug\net5.0\Isomatov_h_PR_31_zd_5.deps.json
+C:\Users\305-8\Desktop\ixs\Isomatov_h_PR_31_zd_5\bin\Debug\net5.0\Isomatov_h_PR_31_zd_5.runtimeconfig.json
+C:\Users\305-8\Desktop\ixs\Isomatov_h_PR_31_zd_5\bin\Debug\net5.0\Isomatov_h_PR_31_zd_5.runtimeconfig.dev.json
+C:\Users\305-8\Desktop\ixs\Isomatov_h_PR_31_zd_5\bin\Debug\net5.0\Isomatov_h_PR_31_zd_5.dll
+C:\Users\305-8\Desktop\ixs\Isomatov_h_PR_31_zd_5\bin\Debug\net5.0\ref\Isomatov_h_PR_31_zd_5.dll
+C:\Users\305-8\Desktop\ixs\Isomatov_h_PR_31_zd_5\bin\Debug\net5.0\Isomatov_h_PR_31_zd_5.pdb
+C:\Users\305-8\Desktop\ixs\Isomatov_h_PR_31_zd_5\obj\Debug\net5.0\Isomatov_h_PR_31_zd_5.csproj.AssemblyReference.cache
+C:\Users\305-8\Desktop\ixs\Isomatov_h_PR_31_zd_5\obj\Debug\net5.0\Isomatov_h_PR_31_zd_5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\305-8\Desktop\ixs\Isomatov_h_PR_31_zd_5\obj\Debug\net5.0\Isomatov_h_PR_31_zd_5.AssemblyInfoInputs.cache
+C:\Users\305-8\Desktop\ixs\Isomatov_h_PR_31_zd_5\obj\Debug\net5.0\Isomatov_h_PR_31_zd_5.AssemblyInfo.cs
+C:\Users\305-8\Desktop\ixs\Isomatov_h_PR_31_zd_5\obj\Debug\net5.0\Isomatov_h_PR_31_zd_5.csproj.CoreCompileInputs.cache
+C:\Users\305-8\Desktop\ixs\Isomatov_h_PR_31_zd_5\obj\Debug\net5.0\Isomatov_h_PR_31_zd_5.dll
+C:\Users\305-8\Desktop\ixs\Isomatov_h_PR_31_zd_5\obj\Debug\net5.0\ref\Isomatov_h_PR_31_zd_5.dll
+C:\Users\305-8\Desktop\ixs\Isomatov_h_PR_31_zd_5\obj\Debug\net5.0\Isomatov_h_PR_31_zd_5.pdb
+C:\Users\305-8\Desktop\ixs\Isomatov_h_PR_31_zd_5\obj\Debug\net5.0\Isomatov_h_PR_31_zd_5.genruntimeconfig.cache

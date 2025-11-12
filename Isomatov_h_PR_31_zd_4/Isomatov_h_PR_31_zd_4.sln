@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.33214.272
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Isomatov_h_PR_31_zd_4", "Isomatov_h_PR_31_zd_4.csproj", "{671DC831-6904-412A-B16B-021B1F5C3351}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{671DC831-6904-412A-B16B-021B1F5C3351}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{671DC831-6904-412A-B16B-021B1F5C3351}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{671DC831-6904-412A-B16B-021B1F5C3351}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{671DC831-6904-412A-B16B-021B1F5C3351}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {381CDC50-4618-4227-8E1A-4525082EA336}
+	EndGlobalSection
+EndGlobal

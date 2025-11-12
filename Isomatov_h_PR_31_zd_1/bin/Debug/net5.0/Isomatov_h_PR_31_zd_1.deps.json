@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "Isomatov_h_PR_31_zd_1/1.0.0": {
+        "runtime": {
+          "Isomatov_h_PR_31_zd_1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Isomatov_h_PR_31_zd_1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
